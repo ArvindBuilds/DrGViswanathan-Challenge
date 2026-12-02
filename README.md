@@ -193,6 +193,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0560-subarray-sum-equals-k](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0621-task-scheduler](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0621-task-scheduler/) | Medium |
+| [0630-course-schedule-iii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0630-course-schedule-iii/) | Hard |
 | [0658-find-k-closest-elements](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -261,6 +262,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0502-ipo](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0502-ipo/) | Hard |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0621-task-scheduler](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0621-task-scheduler/) | Medium |
+| [0630-course-schedule-iii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0630-course-schedule-iii/) | Hard |
 | [0658-find-k-closest-elements](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0767-reorganize-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0767-reorganize-string/) | Medium |
@@ -383,6 +385,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0502-ipo](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0502-ipo/) | Hard |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0621-task-scheduler](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0621-task-scheduler/) | Medium |
+| [0630-course-schedule-iii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0630-course-schedule-iii/) | Hard |
 | [0767-reorganize-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0767-reorganize-string/) | Medium |
 | [0871-minimum-number-of-refueling-stops](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0871-minimum-number-of-refueling-stops/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -501,6 +504,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0502-ipo](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0502-ipo/) | Hard |
 | [0621-task-scheduler](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0621-task-scheduler/) | Medium |
+| [0630-course-schedule-iii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0630-course-schedule-iii/) | Hard |
 | [0658-find-k-closest-elements](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0767-reorganize-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0767-reorganize-string/) | Medium |
