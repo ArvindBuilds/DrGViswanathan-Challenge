@@ -187,6 +187,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0457-circular-array-loop](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0457-circular-array-loop/) | Medium |
+| [0480-sliding-window-median](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0480-sliding-window-median/) | Hard |
 | [0502-ipo](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0502-ipo/) | Hard |
 | [0503-next-greater-element-ii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0525-contiguous-array](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0525-contiguous-array/) | Medium |
@@ -309,6 +310,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0209-minimum-size-subarray-sum](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
+| [0480-sliding-window-median](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0480-sliding-window-median/) | Hard |
 | [0567-permutation-in-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0567-permutation-in-string/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -417,6 +419,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0424-longest-repeating-character-replacement](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0457-circular-array-loop](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0457-circular-array-loop/) | Medium |
+| [0480-sliding-window-median](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0480-sliding-window-median/) | Hard |
 | [0525-contiguous-array](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0567-permutation-in-string/) | Medium |
@@ -505,6 +508,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0295-find-median-from-data-stream](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
+| [0480-sliding-window-median](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0480-sliding-window-median/) | Hard |
 | [0502-ipo](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0502-ipo/) | Hard |
 | [0621-task-scheduler](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0621-task-scheduler/) | Medium |
 | [0630-course-schedule-iii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0630-course-schedule-iii/) | Hard |
@@ -540,6 +544,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0327-count-of-range-sum](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0327-count-of-range-sum/) | Hard |
+| [0480-sliding-window-median](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0480-sliding-window-median/) | Hard |
 ## Sweep Line
 | Problem Name | Difficulty |
 | ------- | ------- |
