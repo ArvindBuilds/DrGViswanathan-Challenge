@@ -170,6 +170,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0018-4sum](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0018-4sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0039-combination-sum](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0046-permutations/) | Medium |
 | [0053-maximum-subarray](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0053-maximum-subarray/) | Medium |
 | [0056-merge-intervals](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0056-merge-intervals/) | Medium |
@@ -626,5 +627,6 @@ I’ll be updating this README throughout the challenge to document my progress,
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0022-generate-parentheses](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0022-generate-parentheses/) | Medium |
+| [0039-combination-sum](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0046-permutations/) | Medium |
 <!---LeetCode Topics End-->
