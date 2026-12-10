@@ -351,6 +351,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0071-simplify-path](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0071-simplify-path/) | Medium |
 | [0076-minimum-window-substring](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0076-minimum-window-substring/) | Hard |
+| [0131-palindrome-partitioning](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0402-remove-k-digits](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0402-remove-k-digits/) | Medium |
 | [0409-longest-palindrome](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0409-longest-palindrome/) | Easy |
@@ -490,6 +491,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0053-maximum-subarray/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0509-fibonacci-number](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0509-fibonacci-number/) | Easy |
@@ -629,4 +631,5 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0022-generate-parentheses](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0046-permutations/) | Medium |
+| [0131-palindrome-partitioning](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0131-palindrome-partitioning/) | Medium |
 <!---LeetCode Topics End-->
