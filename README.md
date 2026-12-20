@@ -644,6 +644,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0144-binary-tree-preorder-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0226-invert-binary-tree/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -664,6 +665,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0144-binary-tree-preorder-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0226-invert-binary-tree/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -680,4 +682,8 @@ I’ll be updating this README throughout the challenge to document my progress,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->
