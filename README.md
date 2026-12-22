@@ -246,6 +246,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0457-circular-array-loop](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0457-circular-array-loop/) | Medium |
 | [0567-permutation-in-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0567-permutation-in-string/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0844-backspace-string-compare](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0844-backspace-string-compare/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -432,6 +433,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0560-subarray-sum-equals-k](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0567-permutation-in-string/) | Medium |
 | [0621-task-scheduler](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0621-task-scheduler/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0767-reorganize-string](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0767-reorganize-string/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -645,6 +647,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0226-invert-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0226-invert-binary-tree/) | Easy |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 ## Depth-First Search
@@ -656,6 +659,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0226-invert-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0226-invert-binary-tree/) | Easy |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -668,6 +672,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0226-invert-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0226-invert-binary-tree/) | Easy |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 ## Breadth-First Search
@@ -677,6 +682,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0102-binary-tree-level-order-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0226-invert-binary-tree/) | Easy |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -691,5 +697,6 @@ I’ll be updating this README throughout the challenge to document my progress,
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->
