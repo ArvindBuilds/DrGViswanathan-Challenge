@@ -642,6 +642,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0094-binary-tree-inorder-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0101-symmetric-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -656,6 +657,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0101-symmetric-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0101-symmetric-tree/) | Easy |
+| [0104-maximum-depth-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0226-invert-binary-tree/) | Easy |
@@ -669,6 +671,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0094-binary-tree-inorder-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0101-symmetric-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
@@ -683,6 +686,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0226-invert-binary-tree/) | Easy |
