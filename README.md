@@ -650,6 +650,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
@@ -665,6 +666,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
 ## Binary Tree
@@ -681,6 +683,7 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0543-diameter-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0951-flip-equivalent-binary-trees](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0951-flip-equivalent-binary-trees/) | Medium |
@@ -711,4 +714,8 @@ I’ll be updating this README throughout the challenge to document my progress,
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/ArvindBuilds/DrGViswanathan-Challenge/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
